@@ -1,0 +1,7 @@
+# Datos privados: el chat y todos sus archivos NO se suben
+Chat de WhatsApp con Conejita/
+node_modules/
+app/dist/
+src/media.json
+seleccionar.html
+src/seleccionar.tpl.html

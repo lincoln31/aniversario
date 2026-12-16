@@ -1,0 +1,1 @@
+window.SELECCION={fotos:[],videos:[]};
